@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your first contract through Claude and BoldSign</title>
+<style>
+  :root { --ink:#2b2621; --muted:#6b6257; --gold:#a8874f; --cream:#f8f3ea; --line:#e4d9c6; --warn:#8c3b2f; --ok:#3d6b3a; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.6; background:#fff; margin:0 auto; max-width: 760px; padding: 24px 16px 56px; font-size: 17px; }
+  h1 { font-size: 34px; font-weight: normal; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 22px; font-weight: normal; border-bottom: 1px solid var(--gold); padding-bottom: 5px; margin: 40px 0 14px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--gold); }
+  .cover { background: var(--cream); padding: 30px 26px; border-left: 4px solid var(--gold); margin-bottom: 20px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--gold); margin-bottom: 10px; }
+  .sub { color: var(--muted); font-size: 17px; margin: 0; }
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+  .steps > li { counter-increment: s; background: var(--cream); border: 1px solid var(--line); padding: 12px 16px; margin-bottom: 10px; }
+  .steps > li h3 { margin: 0 0 4px; color: var(--ink); font-size: 18px; font-weight: normal; }
+  .steps > li h3::before { content: counter(s) ". "; color: var(--gold); }
+  .who { font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--gold); margin-bottom: 4px; }
+  .say { background: #fff; border-left: 3px solid var(--gold); padding: 8px 12px; margin: 8px 0; font-style: italic; }
+  .check { color: var(--ok); }
+  .note { background: var(--cream); border-left: 3px solid var(--gold); padding: 10px 14px; margin: 12px 0 16px; }
+  .warn { border-left-color: var(--warn); }
+  .small { font-size: 14px; color: var(--muted); }
+  pre { background: var(--cream); border: 1px solid var(--line); padding: 12px 14px; white-space: pre-wrap; font-size: 14px; font-family: Menlo, monospace; max-height: 340px; overflow: auto; }
+  button { font: inherit; font-size: 14px; background: var(--gold); color: #fff; border: 0; padding: 6px 14px; cursor: pointer; }
+  .back { font-size: 14px; margin-bottom: 18px; }
+</style>
+
+</head>
+<body>
+<p class="back"><a href="../">All Maclynn documents</a></p>
+<div class="cover">
+  <div class="eyebrow">Maclynn International · 12 November 2026</div>
+  <h1>Your first contract through Claude and BoldSign</h1>
+  <p class="sub">Today's call, step by step: from the client's notes to a signed agreement, then the checks in HighLevel. Tory drives on her own screen; each step gives the sentence to type and what you should see. Prepared by Alexandra Spalato for Tory and Rachel.</p>
+</div>
+
+<div class="note warn"><b>This is a real client.</b> Claude never sends anything without your instruction and a READY check. From today, your contracts go through Claude and BoldSign instead of PandaDoc. Invoicing doesn't change.</div>
+
+<h2>Before we start</h2>
+<ol>
+  <li><b>Quit Claude completely</b> (⌘Q) and open it again. That loads the latest sales toolkit.</li>
+  <li>Click <b>Cowork</b>, then open the <b>Maclynn Sales</b> project. If you can't see it, tell Alexandra and she'll share it with you.</li>
+  <li>Start a <b>new task</b> in the project, name it after the client, and choose <b>Sonnet</b> as the model.</li>
+  <li>Check the toolkit version:
+    <p class="say">Which version of the maclynn-sales plugin is installed?</p>
+    <p class="check">You should see: 0.1.24. If Claude says 0.1.23, Rachel re-syncs the plugin in the organisation settings, and you start a new task.</p></li>
+</ol>
+
+<h2>Stop the permission questions</h2>
+<ol>
+  <li>In Claude, go to <b>Settings &gt; Connectors &gt; Maclynn Signature</b>.</li>
+  <li>Set each tool to <b>Always allow</b>.</li>
+  <li>If a question still appears during the call, click <b>Always allow</b>, not <b>Allow once</b>. Claude won't ask again for that tool.</li>
+</ol>
+<p class="small">No need to send screenshots of these prompts. Only send one when something looks wrong.</p>
+
+<h2>From the notes to the signature</h2>
+<ol class="steps">
+<li><div class="who">Tory</div><h3>Ask for the write-up</h3>
+<p class="say">Write up my meeting with [client's name]. I'm Tory.</p>
+<p class="check">You should see: your notes under your usual headings, from the client's Granola note in Sales calls.</p>
+<p class="small">If the proposal was made outside your Claude, add the PDF or paste the notes into the task.</p></li>
+
+<li><div class="who">Tory</div><h3>Check the proposal</h3>
+<p class="say">Prepare [first name]'s proposal.</p>
+<p>Confirm the brief and the two options, then:</p>
+<p class="say">Yes, that's right.</p>
+<p class="check">You should see: a six-page PDF with the three stages and your phone number.</p></li>
+
+<li><div class="who">Tory</div><h3>Prepare the agreement</h3>
+<p class="say">[First name] accepted the proposal. Prepare the Private Membership Agreement.</p>
+<p class="check">You should see: the full agreement as a PDF on the UK Terms and Conditions v3.0, and a check report.</p></li>
+
+<li><div class="who">Tory</div><h3>Read the check report</h3>
+<ul>
+  <li><b>READY</b>: everything matches. A UK client sent by Tory needs no approval, so this is the expected result.</li>
+  <li><b>A negotiated point</b> (a discount, two payments, a later start): Tory can accept it herself.</li>
+  <li><b>NEEDS RACHEL</b>: the request touches the Terms and Conditions (refund, cancellation and so on). Stop and ask Rachel in writing.</li>
+  <li><b>BLOCKED</b>: something has to be fixed first. Claude says what.</li>
+</ul>
+<p class="small">US clients go to Sarah, then Rachel, before sending.</p></li>
+
+<li><div class="who">Tory</div><h3>Add the client to HighLevel</h3>
+<p>If the client isn't in HighLevel yet, Claude offers to add them. Confirm:</p>
+<p class="say">Yes, add them.</p></li>
+
+<li><div class="who">Tory</div><h3>Name the matchmaker</h3>
+<p class="say">The matchmaker is [name].</p>
+<p class="small">This is required: the matchmaker receives the "Start matchmaking" task. Without one, Claude won't send.</p></li>
+
+<li><div class="who">Tory</div><h3>Send for signature</h3>
+<p class="say">Send [first name]'s agreement for signature.</p>
+<p class="check">You should see: Claude confirms BoldSign has sent it. The client gets an email, and you are the counter-signer.</p></li>
+
+<li><div class="who">Client, then Tory</div><h3>Sign and counter-sign</h3>
+<p>The client signs first. You then get an email from BoldSign: read the agreement and counter-sign.</p>
+<p class="small">If the client doesn't sign during the call, we check the rest afterwards.</p></li>
+</ol>
+
+<h2>After the signature, check together</h2>
+<ul>
+  <li>No banner with a document ID at the top of the pages.</li>
+  <li>In HighLevel, the opportunity is won, the signed PDF is in "Signed agreement", and there's a note on the contact.</li>
+  <li>The "Start matchmaking" task is with the right matchmaker, due the next day.</li>
+  <li>The client is linked to their SmartMatch member record.</li>
+  <li>The client and Tory both received the signed PDF by email.</li>
+</ul>
+
+<h2>Good to know</h2>
+<ul>
+  <li>Tory approves other salespeople's UK contracts through a task in HighLevel. Turn on task notifications in HighLevel and in the LeadConnector app.</li>
+  <li>Keep one task per client in the Maclynn Sales project, and do every step for that client in the same task.</li>
+  <li>Send any other questions in the WhatsApp group.</li>
+</ul>
+
+<p class="small">Prepared by Alexandra Spalato · 12 November 2026 · The earlier steps in more detail: <a href="../first-client/">Your first real client with Claude</a>.</p>
+</body>
+</html>
