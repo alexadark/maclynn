@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude for Maclynn Sales</title>
+<style>
+  :root { --ink:#2b2621; --muted:#6b6257; --gold:#a8874f; --cream:#f8f3ea; --line:#e4d9c6; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.6; background:#fff; margin:0 auto; max-width: 760px; padding: 24px 16px 56px; font-size: 17px; }
+  h1 { font-size: 34px; font-weight: normal; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 22px; font-weight: normal; border-bottom: 1px solid var(--gold); padding-bottom: 5px; margin: 40px 0 14px; }
+  h3 { font-size: 19px; font-weight: normal; margin: 0 0 6px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--gold); }
+  .back { font-size: 14px; margin-bottom: 18px; }
+  .cover { background: var(--cream); padding: 30px 26px; border-left: 4px solid var(--gold); margin-bottom: 20px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--gold); margin-bottom: 10px; }
+  .lead { color: var(--muted); margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; margin: 0 0 8px; }
+  .flow { list-style: none; padding: 0; counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+  .flow li { counter-increment: s; background: var(--cream); border: 1px solid var(--line); padding: 10px 12px; font-size: 15px; margin: 0; }
+  .flow li::before { content: counter(s); display: block; color: var(--gold); font-size: 13px; }
+  .flow b { display: block; font-weight: normal; font-size: 16px; }
+  .step { background: var(--cream); border: 1px solid var(--line); padding: 14px 16px 4px; margin-bottom: 12px; }
+  .say { background: #fff; border-left: 3px solid var(--gold); padding: 8px 12px; margin: 8px 0 12px; font-style: italic; }
+  .say::before { content: "Type in Claude"; display: block; font-style: normal; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); }
+  .note { background: var(--cream); border-left: 3px solid var(--gold); padding: 10px 14px; margin: 12px 0 16px; }
+  .tablewrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 16px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); font-weight: normal; }
+  footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<p class="back"><a href="../">All Maclynn documents</a></p>
+<header class="cover">
+  <div class="eyebrow">Maclynn International · 2 December 2026</div>
+  <h1>Claude for Maclynn Sales</h1>
+  <p class="lead">How the sales workflow in Claude works today, from the consultation to the signed agreement. Updated 2 December 2026, plugin version 0.1.33.</p>
+</header>
+<nav>
+    <a href="#start">Before you start</a>
+    <a href="#flow">The flow</a>
+    <a href="#steps">Step by step</a>
+    <a href="#approvals">Approvals</a>
+    <a href="#ghl">GoHighLevel</a>
+    <a href="#data">Client data</a>
+    <a href="#changed">What changed</a>
+    <a href="#help">Help</a>
+  </nav>
+
+<h2 id="start">Before you start</h2>
+<ol>
+  <li><strong>Work in the Maclynn Sales project.</strong> In Claude, click Cowork, open the Maclynn Sales project and start a new task for each client, named after the client. If you can't see the project, ask Alexandra or Rachel to add you.</li>
+  <li><strong>Check the Maclynn Signature connector is on.</strong> It reads Granola, talks to GoHighLevel and sends agreements through BoldSign. There's no separate Granola connector, and you don't need one. In a task, open the tools menu under the message box and make sure Maclynn Signature is switched on. In Settings &gt; Connectors &gt; Maclynn Signature, set each tool to Always allow so Claude stops asking permission.</li>
+  <li><strong>Keep your consultations in Granola's "Sales calls" space.</strong> Claude can only find meetings there, once Granola has finished the transcript and summary.</li>
+  <li><strong>Turn on task notifications in GoHighLevel</strong>, in your profile settings and in the LeadConnector app on your phone. Approval requests and "Start matchmaking" tasks arrive as GHL tasks.</li>
+  <li><strong>After an update, quit and reopen Claude</strong> before you start a new task. To check, ask: "Which version of the Maclynn plugin do you have?"</li>
+</ol>
+
+<h2 id="flow">The flow at a glance</h2>
+<ul class="flow">
+  <li><b>Consultation</b>Recorded in Granola</li>
+  <li><b>Meeting notes</b>In Tory's template, checked against the transcript</li>
+  <li><b>Client brief</b>Pain points, criteria, quotes, matchmaker</li>
+  <li><b>Proposal</b>Rachel's six-page template, PDF</li>
+  <li><b>Approval</b>Office approver ticks a GHL task</li>
+  <li><b>Agreement</b>Locked T&amp;Cs, checked, sent through BoldSign</li>
+  <li><b>Signed and paid</b>Opportunity won, matchmaker gets the task</li>
+</ul>
+<p>Throughout, Claude extracts and organises what was said and asks you for what only you know. It doesn't add its own interpretation, and you confirm everything before it goes to a client.</p>
+
+<h2 id="steps">Step by step</h2>
+
+<div class="step">
+  <h3>1. Write up the meeting</h3>
+  <div class="say">Write up my meeting with James Carter from this morning.</div>
+  <ul>
+    <li>Claude finds the meeting in Granola's "Sales calls" space. You can also paste a transcript, attach a Teams transcript, or upload a photo of handwritten notes if the client declined the recording.</li>
+    <li>It writes the notes in Tory's template: impressions, background and career, dating and relationships, why matchmaking, objective and subjective criteria, other information, profiles discussed, service and next steps.</li>
+    <li>Your own notes count as your words. Granola doesn't pass your typed notes to Claude, so paste them (or a photo) when it asks. Claude copies them word for word and keeps them apart from the transcript's facts.</li>
+    <li>It checks the notes against the transcript and shows you an accuracy check: what it corrected, what it left out and why, anything marked "(check)".</li>
+    <li>In the same message it asks only what neither the transcript nor your notes show: your impressions of the person and the consultation, the fee, tier, months, hold and start, the next step, the client's email and the Granola note's link (in Granola: Share, then Copy link). It never assumes a next step.</li>
+    <li>Every quotation is word for word from the transcript, with its timestamp.</li>
+  </ul>
+  <p><strong>Flag a moment during the call.</strong> Say "let me make a note of that" out loud. Claude copies what you say right after it into a "Flagged moments" section.</p>
+  <p><strong>Once you confirm the notes,</strong> Claude files them, with the Granola link, on the client's GoHighLevel contact as one note the team can see.</p>
+</div>
+
+<div class="step">
+  <h3>2. Build the client's brief</h3>
+  <div class="say">Yes, draft the proposal.</div>
+  <ul>
+    <li>Before writing any page, Claude shows you the brief: the pain points that matter most to this client, objective criteria (age and location always, others only when relevant), subjective criteria, a few verbatim quotes, and how to position the service.</li>
+    <li>You tell it what matters, which matchmaker suits the client and what to emphasise. Anything Claude inferred is labelled as a suggestion until you confirm it.</li>
+    <li>It then lists the commercial lines (fee, months, hold, start, matchmaker, quotes chosen, anything outside the standard) and waits for your yes.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>3. Get the proposal</h3>
+  <ul>
+    <li>Claude writes the proposal on Rachel's six-page template, with the Journey or Brief emphasis chosen for this client, and renders the PDF.</li>
+    <li>A built-in check blocks the PDF if anything's missing: your phone number, a placeholder, changed fixed wording, the wrong page count.</li>
+    <li>Ask for any change in plain words ("make the letter warmer", "add a month's hold over Christmas"). Once a version has gone to the client, the next one is a new version.</li>
+    <li>The proposal never names anyone else from the network and never promises more than the standard introductions.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>4. Approval</h3>
+  <div class="say">Send this proposal for approval.</div>
+  <ul>
+    <li>Claude creates a task in GoHighLevel for the office approver, who opens it and ticks it. The approval covers that exact PDF: a new render needs a new approval.</li>
+    <li>Ask "Has my proposal for James been approved?" before sending it to the client.</li>
+    <li>If the GHL task can't be used, email the PDF to the approver. When you have their written yes, tell Claude and it records it.</li>
+    <li>You send the proposal to the client yourself. Claude never emails clients. Once it's approved, Claude files the PDF on the client's GHL contact.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>5. Prepare and send the agreement</h3>
+  <div class="say">James has agreed. Prepare his agreement, with the start moved to February.</div>
+  <ul>
+    <li>Claude builds the Private Membership Agreement from the agreed proposal. It writes only the personal pages. The Terms and Conditions, the Acceptance statements and the signature panel are copied unchanged from the approved reference, and a check proves it word for word.</li>
+    <li>UK clients get the UK terms. US clients get the agreement for their office (New York, California, or other).</li>
+    <li>Negotiated points (extra hold, later start, fee reduction, payment split) show only through the line they change. Special conditions and approvals are never printed on the client's pages.</li>
+    <li>The check answers READY, NEEDS APPROVAL (the office approver), NEEDS RACHEL (anything touching the T&amp;Cs) or BLOCKED. Claude tells you what to do in each case.</li>
+    <li>When it's READY and approved, say "Send it for signature". BoldSign emails the client, who fills in their details, ticks the Acceptance statements and signs. Then BoldSign emails you to countersign. You don't need a BoldSign account.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>6. Check on a client</h3>
+  <div class="say">Has James Carter opened his agreement?</div>
+  <ul>
+    <li>Claude tells you whether the client opened it, when, and whether they've signed.</li>
+    <li>It can give you a fresh signing link to nudge them. The link is personal to the client: send it to them only, never forward it or post it in a group.</li>
+  </ul>
+</div>
+
+<div class="step">
+  <h3>7. When the client has paid</h3>
+  <div class="say">James Carter has paid.</div>
+  <ul>
+    <li>Claude marks the opportunity Won in GoHighLevel, adds a payment note, tags the client Private Member and creates the "Start matchmaking" task for the matchmaker.</li>
+    <li><strong>Signed outside BoldSign</strong> (PandaDoc, paper, email)? Say so, with the client's email and matchmaker: "Joanna Smith (joanna@example.com) signed through PandaDoc and has paid. Her matchmaker is Azora." Claude does the same steps.</li>
+    <li>Set the client up in SmartMatch the usual way. The automatic SmartMatch link is still in testing.</li>
+  </ul>
+</div>
+
+<h2 id="approvals">Who approves what</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>Document</th><th>Approver</th></tr>
+  <tr><td>UK proposals and agreements</td><td>Tory Miller</td></tr>
+  <tr><td>US proposals and agreements</td><td>Sarah Powell</td></tr>
+  <tr><td>Tory's, Sarah's or Rachel's own documents, their negotiated points included</td><td>No approval needed</td></tr>
+  <tr><td>Commercial points outside the standard (hold, start date, fee, payment split)</td><td>The office approver, with the document</td></tr>
+  <tr><td>Anything touching the Terms and Conditions (refund, cancellation, liability, confidentiality, data)</td><td>Rachel, in writing</td></tr>
+  <tr><td>When Tory or Sarah is off work</td><td>Rachel MacLynn</td></tr>
+</table>
+</div>
+
+<h2 id="ghl">What happens in GoHighLevel</h2>
+<ul>
+  <li>Confirmed meeting notes (with the Granola link) and each approved proposal PDF go on the client's contact as notes, once per version. Drafts never do.</li>
+  <li>If the client is only in Monday, Claude offers to create them in GHL after your yes.</li>
+  <li>When you send an agreement, Claude puts your name and the fee on the opportunity and moves it to "Verbal Yes / Pending Close". It never overwrites what you've typed yourself.</li>
+  <li>When the client signs, the opportunity moves to "Contract Signed", then to "Won - New Client" once payment is confirmed.</li>
+  <li>New website leads arrive in GHL from Monday with a "monday-lead" tag and their form details. When the Office is set to UK, an unowned opportunity that hasn't reached Briefing Booked goes to Miranda.</li>
+</ul>
+
+<h2 id="data">Client data in Claude</h2>
+<div class="note">
+  <p>The same data protection rules apply as anywhere else. Maclynn's Claude Team plan runs under Anthropic's commercial terms and data processing agreement: Anthropic doesn't train on our conversations, and deleted chats leave its systems within 30 days.</p>
+  <ul>
+    <li>Use client details only where the task needs them: the meeting notes, proposal and agreement do; general questions don't.</li>
+    <li>Don't paste health, religion, sexuality or similar details unless they're needed for the brief.</li>
+    <li>Keep notes and proposals in Claude and on the GHL record. Don't send them by email or message.</li>
+    <li>In Granola, switch off model training in Settings.</li>
+    <li>A data protection impact assessment and an update to the privacy notice are being prepared.</li>
+  </ul>
+</div>
+
+<h2 id="changed">What changed recently</h2>
+<ul>
+  <li><strong>13 November:</strong> Granola is read through the Maclynn Signature connector. If Claude ever says Granola isn't connected, start a new task.</li>
+  <li><strong>16 November:</strong> Ask Claude whether a client has opened or signed their agreement, and get a fresh signing link.</li>
+  <li><strong>19 November:</strong> Confirmed notes and approved proposals are filed on the client's GHL contact.</li>
+  <li><strong>21 November:</strong> Tory's and Sarah's own negotiated points no longer go to Rachel.</li>
+  <li><strong>23 November:</strong> Special conditions and approvals are never printed on the agreement. Note titles on GHL no longer repeat the document type.</li>
+  <li><strong>26 November:</strong> "[Client] has paid" works for agreements signed outside BoldSign too. UK Monday leads go to Miranda.</li>
+  <li><strong>30 November:</strong> Guidance on client data, above.</li>
+</ul>
+<p><strong>Coming next:</strong> after a call, Claude will suggest a follow-up date for you to accept or change. Sales call coaching is paused until January.</p>
+
+<h2 id="help">If something doesn't look right</h2>
+<ul>
+  <li>Start a new task in the Maclynn Sales project. Most odd answers come from an old task that still runs a previous version.</li>
+  <li>Send Alexandra a screenshot on WhatsApp, with the client's first name only.</li>
+  <li>Rachel can update the proposal template for everyone by editing the shared Maclynn proposal and asking Claude to "publish template".</li>
+</ul>
+
+<footer>Maclynn International · Internal guide for the sales team · Updated 2 December 2026</footer>
+</body>
+</html>
