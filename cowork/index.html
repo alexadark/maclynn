@@ -39,7 +39,7 @@
 <div class="cover">
   <div class="eyebrow">Maclynn International · October 2026</div>
   <h1>Claude Cowork setup guide</h1>
-  <p class="sub">How to switch on Cowork with safe settings, and how to use it day to day.<br>Prepared for Rachel MacLynn and Alexa by Alexandra Spalato. Builds on the Claude setup guide of 8 October. Updated 12 October with how to organise Claude for the team, and seats.</p>
+  <p class="sub">How to switch on Cowork with safe settings, and how to use it day to day.<br>Prepared for Rachel MacLynn and Alexa by Alexandra Spalato. Builds on the Claude setup guide of 8 October. Updated 12 October with how to organise Claude for the team, and seats. Updated 2 December with the full list of sites blocked for Claude in Chrome.</p>
 </div>
 
 <h2>What Cowork is</h2>
@@ -68,7 +68,7 @@
 <h3>The risks we're closing</h3>
 <ul>
   <li><b>Hidden instructions:</b> an email, document or web page can contain text meant to steer the AI. Fix: Claude screens every action before it runs, and switches to asking you when something looks off.</li>
-  <li><b>Client data in the browser:</b> Claude in Chrome sees the pages you're logged into. Fix: SmartMatch and banking sites are blocked for Claude.</li>
+  <li><b>Client data in the browser:</b> Claude in Chrome sees the pages you're logged into. Fix: SmartMatch, GoHighLevel, banking and the other sites listed below are blocked for Claude.</li>
   <li><b>Too much access:</b> connecting a whole Documents folder exposes everything in it. Fix: one dedicated work folder per person.</li>
   <li><b>Unattended actions:</b> scheduled tasks run when nobody is watching. Fix: none for now.</li>
   <li><b>Untrusted add-ons:</b> plugins and extensions can extend what Claude does. Fix: only add what we've reviewed together.</li>
@@ -105,8 +105,8 @@ Matchmaking profiles stay in SmartMatch. Never put SmartMatch exports, psycholog
 <h3>Other pages</h3>
 <table>
   <tr><th style="width:38%">Setting</th><th style="width:14%">Set to</th><th>Why</th></tr>
-  <tr><td>Claude in Chrome</td><td class="on">On</td><td>Monday and GoHighLevel connect to Claude directly, through connectors. Claude in Chrome covers everything else: sites with no connector, such as Canva or Mailchimp, web research, and online forms.</td></tr>
-  <tr><td>Claude in Chrome &gt; Blocklist</td><td>Add sites</td><td>SmartMatch (<span class="path">smartmatchapp.com</span>) and your bank. Claude can't open or act on these, in Chrome or the built-in browser. Add any other site holding client profiles.</td></tr>
+  <tr><td>Claude in Chrome</td><td class="on">On</td><td>Monday and GoHighLevel connect to Claude directly, through connectors, so Claude in Chrome doesn't need them, and GoHighLevel is on the blocklist below. Claude in Chrome covers everything else: sites with no connector, such as Canva or Mailchimp, web research, and online forms.</td></tr>
+  <tr><td>Claude in Chrome &gt; Blocklist</td><td>Add sites</td><td>SmartMatch (<span class="path">smartmatchapp.com</span>), GoHighLevel (every address you log in with), BoldSign, your banks and Xero, Outlook and WhatsApp on the web, and password or admin sites. Claude can't open or act on these, in Chrome or the built-in browser. Add any other site holding client profiles. Reasons for each: <a href="../settings-answers/#chrome">settings answers</a>.</td></tr>
   <tr><td>Capabilities &gt; Code execution: network access</td><td>Most limited option</td><td>Cowork uses this setting. Claude doesn't need open internet access to write documents.</td></tr>
   <tr><td>Capabilities &gt; Web search</td><td class="on">On</td><td>Useful for research. It only reads search results and links you share.</td></tr>
   <tr><td>Data and privacy &gt; Public projects</td><td class="off">Off</td><td>Projects can still be shared with colleagues, never publicly.</td></tr>
@@ -279,7 +279,7 @@ Matchmaking profiles stay in SmartMatch. Never put SmartMatch exports, psycholog
   <li>Own account, Maclynn organisation, desktop app.</li>
   <li>One work folder. Nothing in it that isn't needed for the task.</li>
   <li>"Automatically approve" for everyday work, "Manually approve" for anything that matters. Never "Skip all approvals".</li>
-  <li>Claude never opens SmartMatch. Close tabs with client data before using Claude in Chrome.</li>
+  <li>Claude never opens SmartMatch or GoHighLevel in the browser. GoHighLevel goes through the connector. Close tabs with client data before using Claude in Chrome.</li>
   <li>Claude drafts, a person sends. Always reread.</li>
   <li>If Claude does something you didn't ask for, such as opening an unexpected file or site, stop the task and tell Alexa.</li>
   <li>Matchmaking profiles stay in SmartMatch.</li>
@@ -290,7 +290,7 @@ Matchmaking profiles stay in SmartMatch. Never put SmartMatch exports, psycholog
   <li>Organisation settings match Part 1.</li>
   <li>Rachel and Alexa each start a Cowork task in the desktop app, in the Maclynn organisation.</li>
   <li>Only the work folder is connected.</li>
-  <li>SmartMatch is blocked for Claude.</li>
+  <li>SmartMatch and GoHighLevel are blocked for Claude.</li>
   <li>Switching between Automatically and Manually approve works.</li>
   <li>A first document comes out in the Maclynn tone.</li>
 </ul>

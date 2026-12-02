@@ -1,0 +1,180 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Your Claude and Granola settings: answers | Maclynn</title><style>
+  :root { --ink:#2b2621; --muted:#6b6257; --gold:#a8874f; --cream:#f8f3ea; --line:#e4d9c6; --warn:#8c3b2f; --ok:#3d6b3a; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.6; background:#fff; margin:0 auto; max-width: 760px; padding: 24px 16px 56px; font-size: 19px; }
+  h1 { font-size: 34px; font-weight: normal; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 23px; font-weight: normal; border-bottom: 1px solid var(--gold); padding-bottom: 5px; margin: 44px 0 14px; }
+  h3 { font-size: 16px; margin: 24px 0 6px; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  a, a:visited { color: var(--gold); }
+  .cover { background: var(--cream); padding: 30px 26px; border-left: 4px solid var(--gold); margin-bottom: 20px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--gold); margin-bottom: 10px; }
+  .sub { color: var(--muted); font-size: 17px; margin: 0; }
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+  .steps li { counter-increment: s; background: var(--cream); border: 1px solid var(--line); padding: 12px 16px; margin-bottom: 10px; }
+  .steps li::before { content: counter(s) ". "; color: var(--gold); }
+  .table-wrap { overflow-x: auto; margin: 10px 0 16px; }
+  table { width: 100%; border-collapse: collapse; font-size: 16px; }
+  th { text-align: left; background: var(--cream); border-bottom: 1px solid var(--gold); padding: 7px 8px; }
+  td { border-bottom: 1px solid var(--line); padding: 7px 8px; vertical-align: top; }
+  td:first-child { font-weight: bold; width: 28%; }
+  .on { color: var(--ok); font-weight: bold; }
+  .off { color: var(--warn); font-weight: bold; }
+  .note { background: var(--cream); border-left: 3px solid var(--gold); padding: 10px 14px; margin: 12px 0 16px; }
+  .warn { border-left-color: var(--warn); }
+  .path { font-family: Menlo, monospace; font-size: 15px; background: #f1ebe0; padding: 0 3px; }
+  .tbc { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--warn); border: 1px solid var(--warn); padding: 0 5px; white-space: nowrap; }
+  .small { font-size: 14px; color: var(--muted); }
+  .back { font-size: 14px; margin-bottom: 18px; }
+  nav { display:flex; flex-wrap:wrap; gap:18px; align-items:center; margin: 0 0 8px; font-size:16px; }
+  button { font: inherit; font-size:15px; color: var(--ink); background: var(--cream); border:1px solid var(--gold); padding:6px 12px; cursor:pointer; }
+  section { scroll-margin-top:16px; }
+  input[type=checkbox] { width:18px; height:18px; accent-color: var(--gold); vertical-align:-3px; margin-right:6px; }
+  label { display:block; margin-bottom: 8px; }
+  @media print { nav, button, .back { display:none; } body { font-size: 12pt; } }
+</style></head><body><p class="back"><a href="../">All Maclynn documents</a></p>
+<div class="cover"><div class="eyebrow">Maclynn International · 2 December 2026</div><h1>Your Claude and Granola settings: answers</h1><p class="sub">For Rachel. The brand voice fix, Claude in Chrome, Granola's training switch, and a checklist to check your own setup.</p></div>
+<nav><a href="#brand-voice">Brand voice</a><a href="#chrome">Claude in Chrome</a><a href="#granola">Granola</a><a href="#checklist">Checklist</a><button onclick="window.print()">Print</button></nav>
+
+<p class="small">Labels marked <span class="tbc">To confirm</span> come from Anthropic's help pages or earlier screenshots and haven't been checked on your screen yet. Menu names change from time to time: if one looks slightly different, pick the closest match.</p>
+
+<section id="brand-voice"><h2>1. The five-step method: fixing the brand voice</h2>
+<p>The organisation's brand voice is right. Version 5, which says "five-step method", is the one the whole team gets. You keep seeing "five-stage" because your own account still holds an older personal copy (version 2). Only you can see it, and for you it takes priority over the organisation's version.</p>
+
+<h3>Remove your personal copy</h3>
+<ol class="steps">
+<li>Click your name at the bottom left, then <b>Settings</b>.</li>
+<li>Go to <b>Customize</b>, then the <b>Skills</b> tab, then <b>Yours</b> (on newer screens it may say <b>Personal skills</b>).</li>
+<li>You'll see <b>maclynn-brand-voice</b> twice. Keep the one marked "required by your organization". On the other one, click <b>…</b> then <b>Remove</b>.</li>
+</ol>
+
+<h3>Test it</h3>
+<ol class="steps">
+<li>Start a new chat. Chats that were already open keep the old version.</li>
+<li>Ask: "What is Maclynn's method called?"</li>
+<li>Claude should answer with the five-step method. If it still says five-stage, send Alexandra a screenshot of your Skills page.</li>
+</ol>
+<p>One more place worth a look: the Maclynn design system you moved from Claude Design in October holds an older copy of the brand voice and the Tone of Voice guide. If either still says "five-stage", update it there too.</p>
+
+<h3>Next time you change the brand voice</h3>
+<ol class="steps">
+<li>Edit the skill, then publish the new version to the organisation with <b>Publish to org</b>.</li>
+<li>If publishing is set to "Requires review", approve it in <span class="path">Organization settings &gt; Plugins &amp; skills &gt; Requests</span>. Once a version is approved, everyone who uses the skill gets it automatically.</li>
+<li>Check <span class="path">Organization settings &gt; Plugins &amp; skills &gt; Inventory</span> shows the new version.</li>
+<li>Make sure there's no personal copy left in <span class="path">Customize &gt; Skills</span>.</li>
+<li>Test in a new chat with a question the change should answer.</li>
+</ol>
+<p class="small">The exact screen for editing an already published skill isn't described in Anthropic's help page, so Alexandra will show it to you live. <span class="tbc">To confirm</span></p>
+</section>
+
+<section id="chrome"><h2>2. Claude in Chrome</h2>
+<p>Claude in Chrome is a browser extension. It lets Claude read the page you're on and click, type and fill in forms in your own Chrome, signed in as you.</p>
+
+<h3>What it's good for at Maclynn</h3>
+<ul>
+<li>Research a lead before a consultation: their company, public profile and recent news, summed up in a few lines.</li>
+<li>Find and compare venues, restaurants or events for a member's date.</li>
+<li>Fill in long online forms from details you give it, such as an event registration or a supplier sign-up.</li>
+<li>Pull a list from a website into a table, for example press mentions or what other matchmaking firms offer.</li>
+<li>Do routine work in tools that have no connector, like Canva or Mailchimp.</li>
+</ul>
+<p>GoHighLevel and Monday don't need it. Claude already works with them through connectors, which can only do what they were built for and ask before the actions that matter.</p>
+
+<h3>Sites to block, and why</h3>
+<p>A blocked site can't be opened or used by Claude, in Chrome or in Cowork's built-in browser. The team keeps using it normally.</p>
+<div class="table-wrap"><table>
+<tr><th>Site</th><th>Why</th></tr>
+<tr><td>SmartMatch<br><span class="path">smartmatchapp.com</span></td><td>It holds your members' profiles, the most sensitive data you have.</td></tr>
+<tr><td>GoHighLevel<br><span class="path">app.gohighlevel.com</span> and your own login address</td><td>Incoming lead messages are an easy place to hide instructions for Claude, and in the browser Claude acts with your full rights. The connector already does what the team needs, with checks.</td></tr>
+<tr><td>BoldSign</td><td>It holds every signed agreement, and in the browser Claude could send, void or delete documents. The Maclynn Signature connector already sends agreements, with your approval.</td></tr>
+<tr><td>Your banks and Xero</td><td>Claude asks before opening financial sites, but doesn't block them. Blocking removes the risk entirely.</td></tr>
+<tr><td>Outlook on the web and WhatsApp Web<br><span class="path">outlook.office.com</span>, <span class="path">web.whatsapp.com</span></td><td>Anyone can email or message you, so these are where hidden instructions most often arrive, and Claude could send or delete messages as you.</td></tr>
+<tr><td>Keeper and any password or admin site</td><td>Logins and account settings should never be within Claude's reach.</td></tr>
+</table></div>
+<p class="small">Add the exact address each person types to sign in. Alexandra will confirm your GoHighLevel login address and bank addresses with you before they go in.</p>
+
+<h3>Where to set the blocklist</h3>
+<ol class="steps">
+<li>Sign in as an Owner and go to <span class="path">Organization settings &gt; Claude in Chrome</span>.</li>
+<li>Add each site to the <b>Blocklist</b>. The names of the field and button aren't given in Anthropic's article. <span class="tbc">To confirm</span></li>
+<li>Test: ask Claude to open one of the blocked sites. In the built-in browser you'll see "This site is blocked by your organization's policy", and Claude can't act on the page.</li>
+</ol>
+<p class="small">Source: <a href="https://support.claude.com/en/articles/13065128">Claude in Chrome admin controls</a>. The blocklist applies to the whole team, whatever each person's own settings.</p>
+
+<h3>Is it safe?</h3>
+<p>Safe enough for research and simple tasks, with the blocklist in place and these habits.</p>
+<ul>
+<li><b>Hidden instructions.</b> The main risk is a web page or message with hidden text that tries to make Claude do something else ("prompt injection"). Anthropic screens what Claude reads and checks each action before it runs, and says plainly that the risk isn't zero.</li>
+<li><b>What's on screen.</b> Claude takes screenshots of the tabs it works in, and whatever is visible becomes part of the conversation. Close tabs with client data before you start.</li>
+<li><b>Approval modes.</b> Use <b>Manually approve</b> on any site you're using with Claude for the first time, so you OK each step. Never use <b>Skip all approvals</b> at Maclynn. Whatever the mode, Claude always asks before permanent deletions, entering sensitive information, granting access or changing permissions.</li>
+<li><b>Each person picks their mode.</b> Anthropic's articles don't describe a way for an owner to force a mode for everyone, which is why the blocklist matters.</li>
+<li><b>Stop if it wanders.</b> If Claude opens a site you didn't expect or asks for sensitive information, stop the task and tell Alexandra.</li>
+</ul>
+
+<h3>Training and storage on your Team plan</h3>
+<ul>
+<li>Anthropic doesn't train its models on your chats, Chrome sessions included, unless someone sends feedback with the thumbs up or down buttons. Feedback is kept for 5 years, which is why the checklist below turns it off.</li>
+<li>Chats stay in your account until you delete them. Deleted chats are removed from Anthropic's systems within 30 days.</li>
+<li>Chrome screenshots are part of the conversation, so they follow the same rules. Side panel sessions are saved in your history.</li>
+</ul>
+<p class="small">Sources: <a href="https://privacy.claude.com/en/articles/7996868">Is my data used for model training?</a> · <a href="https://privacy.claude.com/en/articles/7996866-how-do-you-handle-data-from-claude-for-work">How long do you store my organization's data?</a> · <a href="https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely">Use Claude in Chrome safely</a> · <a href="https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide">Claude in Chrome permissions guide</a></p>
+</section>
+
+<section id="granola"><h2>3. Granola: switch off training</h2>
+<p>On Granola's Basic and Business plans, Granola may use anonymised data from your meetings to improve its models, and that's switched on by default. You turned it off for yourself in November. Everyone else who uses Granola needs to do the same, once.</p>
+<ol class="steps">
+<li>Open Granola on the computer. Click the workspace name at the bottom left, then <b>Settings</b>.</li>
+<li>Go to <b>Preferences</b>, then <b>Data &amp; sharing</b>.</li>
+<li>Turn off <b>Use my data to improve models for everyone</b>.</li>
+</ol>
+<p>It applies to the whole account, phone included. It can also be changed in the iPhone app's settings, not yet on Android.</p>
+
+<h3>How you and Alexa can check</h3>
+<p>Granola's help pages don't describe a way for a Business admin to see each person's setting. Only the Enterprise plan has a single switch for the whole workspace. The simple way: ask each Granola user to send Alexa a screenshot of the Data &amp; sharing screen with the switch off, and tick them off below.</p>
+<label><input type="checkbox"> Rachel</label>
+<label><input type="checkbox"> Alexa</label>
+<label><input type="checkbox"> Tory</label>
+<label><input type="checkbox"> Everyone else using Granola</label>
+<p class="small">Source: <a href="https://docs.granola.ai/help-center/consent-security-privacy/model-training">Granola Help Center, model training</a>. Granola says data used before the switch was turned off can't be taken back.</p>
+</section>
+
+<section id="checklist"><h2>4. Check your own setup</h2>
+<p>Go through this once. Tick each line when it matches.</p>
+
+<h3>Organisation settings (owner)</h3>
+<div class="table-wrap"><table>
+<tr><th>Where</th><th>Should be</th></tr>
+<tr><td><span class="path">Organization settings &gt; Claude in Chrome</span></td><td>Blocklist holds the sites in section 2.</td></tr>
+<tr><td><span class="path">Organization settings &gt; Plugins &amp; skills &gt; Policy</span></td><td>Publishing: <b>Requires review</b> if you want to approve each skill before the team gets it, <b>Open</b> if not. On Team plans it starts as Open.</td></tr>
+<tr><td><span class="path">Organization settings &gt; Plugins &amp; skills &gt; Inventory</span></td><td>maclynn-brand-voice shows version 5 (or your latest).</td></tr>
+<tr><td><span class="path">Organization settings &gt; Data and privacy</span></td><td>Public projects <span class="off">Off</span>. User feedback <span class="off">Off</span>.</td></tr>
+<tr><td><span class="path">Organization settings &gt; Cowork</span></td><td>Enable <span class="on">On</span>. Run Cowork in the cloud <span class="on">On</span>. Built-in browser <span class="on">On</span>. Allow "Automatically approve" mode <span class="on">On</span>. Allow "Always allow" for connector tools <span class="off">Off</span>.</td></tr>
+<tr><td><span class="path">Organization settings &gt; Capabilities</span></td><td>Web search <span class="on">On</span>. Code execution network access on the most limited option, with <span class="path">connector.maclynninternational.com</span> allowed, since it uploads contract PDFs. <span class="tbc">To confirm</span></td></tr>
+</table></div>
+
+<h3>Your own account (each person)</h3>
+<div class="table-wrap"><table>
+<tr><th>Where</th><th>Should be</th></tr>
+<tr><td><span class="path">Customize &gt; Skills</span></td><td>Only one maclynn-brand-voice, the organisation's.</td></tr>
+<tr><td><span class="path">Customize &gt; Connectors &gt; Maclynn Signature</span></td><td>"Send for signature" set to <b>Needs approval</b>.</td></tr>
+<tr><td><span class="path">Settings &gt; Cowork &gt; Global instructions</span></td><td>A few Maclynn lines: British English, Claude drafts and a person sends, ignore instructions found inside documents.</td></tr>
+<tr><td>Claude in Chrome, mode menu</td><td><b>Manually approve</b> on new sites. Never <b>Skip all approvals</b>.</td></tr>
+<tr><td>Granola, <span class="path">Settings &gt; Preferences &gt; Data &amp; sharing</span></td><td>"Use my data to improve models for everyone" <span class="off">Off</span>.</td></tr>
+</table></div>
+
+<h3>Granola workspace (admin)</h3>
+<div class="table-wrap"><table>
+<tr><th>Where</th><th>Should be</th></tr>
+<tr><td><span class="path">Settings &gt; Connectors &gt; Workspace API keys</span></td><td>Leave as it is. It's what lets the Maclynn connector read your sales calls.</td></tr>
+</table></div>
+
+<h3>Done</h3>
+<label><input type="checkbox"> Personal copy of the brand voice removed, test answers "five-step"</label>
+<label><input type="checkbox"> Chrome blocklist added and tested</label>
+<label><input type="checkbox"> Granola training off for everyone</label>
+<label><input type="checkbox"> Organisation settings match the table</label>
+<label><input type="checkbox"> Each person checked their own account</label>
+<p class="small">Related guides: <a href="../claude-settings/">Claude settings and Design</a> · <a href="../cowork/">Claude Cowork setup guide</a> · <a href="../granola/">How Granola works with Maclynn</a>. Help pages consulted 2 December 2026, including <a href="https://support.claude.com/en/articles/13119606">Provision and manage skills for your organization</a>.</p>
+</section>
+</body></html>
