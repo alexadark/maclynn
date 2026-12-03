@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Granola · Maclynn guide</title>
+<style>
+  :root { --ink:#2b2621; --muted:#6b6257; --gold:#a8874f; --cream:#f8f3ea; --line:#e4d9c6; }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.6; background:#fff; margin:0 auto; max-width: 760px; padding: 24px 16px 56px; font-size: 17px; }
+  h1 { font-size: 34px; font-weight: normal; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 22px; font-weight: normal; border-bottom: 1px solid var(--gold); padding-bottom: 5px; margin: 40px 0 14px; }
+  h3 { font-size: 19px; font-weight: normal; margin: 24px 0 6px; }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--gold); }
+  code { font-family: inherit; background: var(--cream); padding: 0 4px; }
+  blockquote { background: var(--cream); border-left: 3px solid var(--gold); padding: 10px 14px; margin: 12px 0 16px; }
+  .back { font-size: 14px; margin-bottom: 18px; }
+  .cover { background: var(--cream); padding: 30px 26px; border-left: 4px solid var(--gold); margin-bottom: 20px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--gold); margin-bottom: 10px; }
+  .lead { color: var(--muted); margin: 0; }
+  .tablewrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 16px; font-size: 16px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); font-weight: normal; }
+  footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+</style>
+</head>
+<body>
+<p class="back"><a href="../">Maclynn guide</a> · <a href="../../">All Maclynn documents</a></p>
+<header class="cover">
+  <div class="eyebrow">Maclynn International · Maclynn guide</div>
+  <h1>Granola</h1>
+  <p class="lead">Last confirmed: 2 December 2026, from &quot;How Granola works with Maclynn&quot; (1 November) and the settings answers.</p>
+</header>
+<h2>What it's for</h2>
+<p>Granola records consultations (Zoom, Teams or in person) so Claude can write the meeting notes. Maclynn is on the Business plan, which the connection needs.</p>
+<h2>Before you start (once)</h2>
+<ul>
+<li>Alexa installs Granola for you.</li>
+<li>Turn off "Use my data to improve models for everyone": Settings &gt; Preferences &gt; Data &amp; sharing. Send Alexa a screenshot (<a href="../data-and-security/">Client data and security</a>).</li>
+<li>Leave the workspace's API key as it is (Settings &gt; Connectors &gt; Workspace API keys): it's what lets the Maclynn connector read sales calls.</li>
+</ul>
+<h2>Each meeting</h2>
+<ol>
+<li><strong>Before the call:</strong> ask for consent and start Granola. If the client says no, don't record: take handwritten notes.</li>
+<li><strong>During the call:</strong> type your impressions in the Granola window. A few words are enough. Say "let me make a note of that" out loud to flag a moment.</li>
+<li><strong>After the call:</strong> put the note in the "Sales calls" space. Notes left in a personal folder stay private and Claude can't read them.</li>
+<li><strong>In Claude:</strong> ask for the write-up (<a href="../sales-workflow/">Sales workflow: from consultation to signed agreement</a>, step 1). For handwritten notes, add a photo of the page.</li>
+</ol>
+<h2>Three kinds of notes</h2>
+<div class="tablewrap"><table><tr><th>Kind</th><th>How Claude uses it</th></tr><tr><td>Transcript</td><td>Facts and the client's exact words. Nothing is added that wasn't said</td></tr><tr><td>Your typed notes</td><td>Kept word for word as "Salesperson's impression", never mixed with the transcript. Paste them when Claude asks</td></tr><tr><td>Handwritten</td><td>A photo is enough: Claude transcribes it first and shows you what it read</td></tr></table></div>
+<p>Granola's own AI summary is never used as a source.</p>
+<h2>What stays private</h2>
+<ul>
+<li>The Maclynn connector only reads "Sales calls" and other spaces with API access on. Personal notes are never read.</li>
+<li>Anything sensitive (health, family, money, a named ex, anything said in confidence) is marked private in the notes and never reaches a proposal.</li>
+</ul>
+<h2>Cost</h2>
+<p>Business plan: $14 per user per month, each active member is a paid seat (checked 1 November). Sharing a single note is free.</p>
+<h2>Not like this</h2>
+<p>"Add the Granola connector to Claude." Not needed for the sales workflow: Claude reads Granola through the Maclynn Signature connector. Granola's own connector is optional, for personal questions about your meetings.</p>
+<footer>Maclynn International · Generated from the Maclynn guide in Claude on 3 December 2026. Ask Claude the same questions: it answers from these pages.</footer>
+</body>
+</html>
