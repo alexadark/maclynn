@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Appel avec Alexa, 3 décembre</title>
+<style>
+  :root { --ink:#2b2621; --muted:#6b6257; --gold:#a8874f; --cream:#f8f3ea; --line:#e4d9c6; --bg:#fff; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#efe8dc; --muted:#b5aa99; --gold:#d2b27a; --cream:#2a241c; --line:#3d352a; --bg:#1a1611; } }
+  * { box-sizing: border-box; }
+  body { font-family: Georgia, "Times New Roman", serif; color: var(--ink); line-height: 1.55; background: var(--bg); margin: 0 auto; max-width: 820px; padding: 24px 16px 56px; font-size: 17px; }
+  h1 { font-size: 32px; font-weight: normal; margin: 0 0 8px; line-height: 1.2; }
+  h2 { font-size: 21px; font-weight: normal; border-bottom: 1px solid var(--gold); padding-bottom: 5px; margin: 32px 0 6px; }
+  a { color: var(--gold); }
+  .cover { background: var(--cream); padding: 26px 24px; border-left: 4px solid var(--gold); margin-bottom: 18px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 2px; font-size: 12px; color: var(--gold); margin-bottom: 10px; }
+  .sub { color: var(--muted); margin: 0; }
+  ul.check { list-style: none; padding: 0; margin: 0; }
+  ul.check li { border-bottom: 1px solid var(--line); padding: 9px 4px; }
+  ul.check label { display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+  ul.check input { width: 20px; height: 20px; margin-top: 4px; accent-color: var(--gold); flex: none; }
+  ul.check input:checked + span { color: var(--muted); text-decoration: line-through; }
+  .small { font-size: 14px; color: var(--muted); }
+  button { font: inherit; font-size: 14px; background: none; border: 1px solid var(--gold); color: var(--gold); padding: 4px 12px; cursor: pointer; margin-top: 24px; }
+  @media print { button { display: none; } }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">Maclynn International · Appel</div>
+  <h1>Appel avec Alexa, jeudi 3 décembre</h1>
+  <p class="sub">Les points à voir, dans l'ordre. Coche au fur et à mesure : les cases restent cochées sur ce navigateur.</p>
+  <p class="sub" style="margin-top:10px">Page complète de préparation : <a href="https://claude.ai/artifact/1yLxeFG2nDoBs1hDWCExww">Maclynn review and roadmap</a></p>
+</div>
+
+<h2>1. Synchro SmartMatch vers GoHighLevel</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Où en est-on</span></label></li>
+  <li><label><input type="checkbox"><span>Qui fait quoi</span></label></li>
+  <li><label><input type="checkbox"><span>L'événement « Client updated » (Yuriy)</span></label></li>
+</ul>
+
+<h2>2. Tags</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Rachel garde « open member » et « private member », les deux</span></label></li>
+</ul>
+
+<h2>3. Inventaire Mailchimp</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Listes et audiences</span></label></li>
+  <li><label><input type="checkbox"><span>Automatisations</span></label></li>
+  <li><label><input type="checkbox"><span>Ce que Monday y envoie</span></label></li>
+</ul>
+
+<h2>4. Workflows GoHighLevel</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Vérifier ses brouillons de workflows</span></label></li>
+  <li><label><input type="checkbox"><span>Puis réactiver la mise à jour Monday vers GoHighLevel (coupée depuis le 26 novembre)</span></label></li>
+</ul>
+
+<h2>5. Leads</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Anciens leads</span></label></li>
+  <li><label><input type="checkbox"><span>Leads UK de Miranda</span></label></li>
+  <li><label><input type="checkbox"><span>Mail de bienvenue</span></label></li>
+</ul>
+
+<h2>6. Équipe</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>Sarah et Grace : Claude, Granola, BoldSign</span></label></li>
+  <li><label><input type="checkbox"><span>Le siège de Liv</span></label></li>
+  <li><label><input type="checkbox"><span>Passage de ChatGPT à Claude d'ici fin décembre</span></label></li>
+  <li><label><input type="checkbox"><span>Alexa passe en « Can edit » (pas Owner : Alexandra ne peut pas le donner)</span></label></li>
+</ul>
+
+<h2>7. DPIA et feuille de route</h2>
+<ul class="check">
+  <li><label><input type="checkbox"><span>DPIA envoyée le 2 décembre : retour d'Alexa</span></label></li>
+  <li><label><input type="checkbox"><span>Trier la feuille de route ensemble</span></label></li>
+</ul>
+
+<button type="button" id="reset">Tout décocher</button>
+<p class="small" style="margin-top:28px">Préparé le 3 décembre 2026.</p>
+
+<script>
+  const boxes = [...document.querySelectorAll('ul.check input')];
+  const key = 'maclynn-appel-alexa-2026-12-03';
+  let saved = [];
+  try { saved = JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) {}
+  boxes.forEach((b, i) => {
+    b.checked = !!saved[i];
+    b.addEventListener('change', () => {
+      try { localStorage.setItem(key, JSON.stringify(boxes.map(x => x.checked))); } catch (e) {}
+    });
+  });
+  document.getElementById('reset').addEventListener('click', () => {
+    boxes.forEach(b => { b.checked = false; });
+    try { localStorage.removeItem(key); } catch (e) {}
+  });
+</script>
+</body>
+</html>
